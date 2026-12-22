@@ -1,0 +1,6 @@
+{
+  "name": "AUTOVERSE | Luxury Car Catalog",
+  "description": "The World of Automotive Excellence — Curated luxury catalog featuring BMW, Mercedes-Benz, Land Rover, Porsche, and Pagani.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
